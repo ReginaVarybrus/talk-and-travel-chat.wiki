@@ -18,6 +18,10 @@ User flow:
   "isSubscribe": "",
 }`
 
+`
+class
+`
+
 Приєднання
 /countries/{name}/join
 
