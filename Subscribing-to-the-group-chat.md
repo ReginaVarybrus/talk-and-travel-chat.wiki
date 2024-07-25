@@ -16,11 +16,11 @@ User flow:
 ```json
 {
  "country" : {
-    "id": "",
-    "countryName": "",
-    "flagCode": "",
-    "groupMessages": "",
-    "partisipants_amount": ""
+    "id": "number",
+    "countryName": "string",
+    "flagCode": "string",
+    "groupMessages": "Message[]",
+    "partisipants_amount": "Partisipant[]"
  },
  "isSubscribed" : "boolean"
 }
