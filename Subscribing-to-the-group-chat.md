@@ -22,7 +22,7 @@ User flow:
     "groupMessages": "",
     "partisipants_amount": ""
  },
- "isSubscribed" : boolean
+ "isSubscribed" : "boolean"
 }
 
 
