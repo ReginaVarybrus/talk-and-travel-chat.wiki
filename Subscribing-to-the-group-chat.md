@@ -9,18 +9,18 @@ User flow:
 `. `
 Відповідь: 
 
-`{
+`
+{
  "id": "",
  "countryName": "",
  "flagCode": "",
  "groupMessages": "",
  "partisipants_amount": "",
   "isSubscribe": "",
-}`
+}
+`
 
-`
-class
-`
+
 
 Приєднання
 /countries/{name}/join
