@@ -37,6 +37,6 @@ User flow:
 
 ```json
 {
- "userId": "",
+ "userId": "number",
 }
 ```
