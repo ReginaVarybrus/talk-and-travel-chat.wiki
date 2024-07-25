@@ -6,8 +6,8 @@ User flow:
 
 ```json
 {
-"flagCode": "ao"
- "userId": "",
+ "flagCode": "string" // наприклад: ao
+ "userId": "string",
 }
 ```
 
