@@ -26,7 +26,7 @@ User flow:
 
 
 
-Приєднання HTTP
+Приєднання HTTP POST
 /countries/{name}/join
 
 
