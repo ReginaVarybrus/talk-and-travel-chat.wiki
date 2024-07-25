@@ -6,7 +6,7 @@ User flow:
 
 ```json
 {
- "flagCode": "ao"
+"flagCode": "ao"
  "userId": "",
 }
 ```
@@ -15,13 +15,18 @@ User flow:
 
 ```json
 {
- "id": "",
- "countryName": "",
- "flagCode": "",
- "groupMessages": "",
- "partisipants_amount": "",
- "isSubscribe": "",
+ country : {
+    "id": "",
+    "countryName": "",
+    "flagCode": "",
+    "groupMessages": "",
+    "partisipants_amount": ""
+ }
+ "isSubscribed" : boolean
 }
+
+
+
 ```
 
 
