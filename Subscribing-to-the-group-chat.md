@@ -14,7 +14,8 @@ User flow:
  `"countryName": "",`
  `"flagCode": "",`
  `"groupMessages": "",`
- `"partisipants_amount": "",`
+ `"partisipants_amount": "",
+  "isSubscribe": "",
 `}`
 
 Приєднання
