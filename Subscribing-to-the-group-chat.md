@@ -29,3 +29,9 @@ User flow:
 Приєднання
 /countries/{name}/join
 
+
+```json
+{
+ "userId": "",
+}
+```
