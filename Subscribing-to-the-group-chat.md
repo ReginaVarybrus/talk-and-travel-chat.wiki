@@ -21,7 +21,7 @@ User flow:
     "flagCode": "",
     "groupMessages": "",
     "partisipants_amount": ""
- }
+ },
  "isSubscribed" : boolean
 }
 
