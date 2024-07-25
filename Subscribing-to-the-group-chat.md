@@ -12,8 +12,10 @@ User flow:
 ```
 
 Відповідь WS /countries/{countryName}: 
-country - country DTO
-isSubscribed - чи юзер підписаний на країну
+* country - country DTO
+*  isSubscribed - чи юзер підписаний на країну
+
+
 ```json
 {
  "country" : {
