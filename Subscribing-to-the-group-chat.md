@@ -7,7 +7,7 @@ User flow:
 ```json
 {
  "flagCode": "ao"
-  "userId": "",
+ "userId": "",
 }
 ```
 
@@ -20,7 +20,7 @@ User flow:
  "flagCode": "",
  "groupMessages": "",
  "partisipants_amount": "",
-  "isSubscribe": "",
+ "isSubscribe": "",
 }
 
 
