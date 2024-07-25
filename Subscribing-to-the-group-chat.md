@@ -9,7 +9,7 @@ User flow:
 `. `
 Відповідь: 
 
-`
+```json
 {
  "id": "",
  "countryName": "",
@@ -18,7 +18,7 @@ User flow:
  "partisipants_amount": "",
   "isSubscribe": "",
 }
-`
+```
 
 
 
