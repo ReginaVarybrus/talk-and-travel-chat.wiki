@@ -9,6 +9,14 @@ User flow:
 . 
 Відповідь: 
 
+{
+ "id": "",
+ "countryName": "",
+ "flagCode": "",
+ "groupMessages": "",
+ "partisipants_amount": "",
+}
+
 Приєднання
 /countries/{name}/join
 
