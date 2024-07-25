@@ -15,7 +15,7 @@ User flow:
 
 ```json
 {
- country : {
+ "country" : {
     "id": "",
     "countryName": "",
     "flagCode": "",
