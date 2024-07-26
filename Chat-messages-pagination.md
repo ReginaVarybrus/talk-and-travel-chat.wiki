@@ -7,6 +7,6 @@ HTTP GET ```/countries/{name}/messages ```
 * size  - максимальний розмір списку
 
 Відповідь
-```json
+```
 MessageDto[]
 ```
