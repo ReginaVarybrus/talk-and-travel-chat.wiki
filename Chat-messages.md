@@ -9,9 +9,7 @@ WS /group-messages
 ```
 
 Subscribe to receive chat messages of a specific country:
-WS ```txt 
-/countries/{name}/messages 
-``` 
+WS ``` /countries/{name}/messages ```
 ```json
 {
  "id": "number",
