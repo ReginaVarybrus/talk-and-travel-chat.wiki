@@ -3,7 +3,7 @@ WS /group-messages
 ```json
 {
  "content": "string",
- "countryId": "number,
+ "countryId": "number",
  "senderId": "number"
 }
 ```
