@@ -47,8 +47,14 @@ HTTP PUT```/countries/{id}/last-read-message```
 тоді коли він відкриє його зараз то прийде список повідомлень від 125 до 175, тобто список сформувався відносно поля ```lastReadMessageId```
 який вказував на 150 повідомлення як останнє прочитане.
 
+![OpenChat](https://github.com/user-attachments/assets/8c2a7d86-cd5d-4b63-a3c0-1d7f9571a8c3)
+
 ## Pagination
 Завантаження повідомлень в чат відбувається асинхронно через HTTP запит\
+
+![OpenChat3](https://github.com/user-attachments/assets/948f768f-8d08-43be-968e-7bb9e51c2609)
+
+
 HTTP GET ```/countries/{name}/messages ```
 Параметри:
 * userId  - id користувача який відкрив чат
