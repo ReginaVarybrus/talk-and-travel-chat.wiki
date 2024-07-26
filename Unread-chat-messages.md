@@ -5,8 +5,8 @@
 Лічильник непрочитаних повідомлень буде показуватись.
 
 Якщо користувач уже відкривав чат то список повідомлень буде формуватись відносно поля ```lastReadMessageId```.
-Коли юзер читає чат, на сервер відправляється запит на оновлення поля ```lastReadMessageId```
-HTTP PUT /countries/{id}/last-read-message
+Коли юзер читає чат, на сервер відправляється запит на оновлення поля ```lastReadMessageId```.
+HTTP PUT ```/countries/{id}/last-read-message```
 ```json
 {
   "userId" : "number", 
