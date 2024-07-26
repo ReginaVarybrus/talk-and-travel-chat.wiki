@@ -1,5 +1,5 @@
 Create message:
-WS /group-messages
+WS ``` /group-messages ```
 ```json
 {
  "content": "string",
