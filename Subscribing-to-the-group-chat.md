@@ -33,31 +33,6 @@ User flow:
 
 ```
 
-При відправці повідомлення, запит іде на WS `/chat/group-messages` ендпоінт. В body відпрвляється:
-
-```json
-{
- "content": "string"
- "countryId": "number",
- "senderId" : "number"
-}
-```
-
-Відповідь WS /countries/{countryName}/messages: 
-
-```json
-{
-  "id": "number",
-  "userName":"string",
-  "userEmail":"string",
-  "about": "string",
-  "creationDate": "string",
-  "id": "number",
-  "content": "string"
-}
-
-```
-
 Приєднання HTTP POST
 /countries/{name}/join
 
