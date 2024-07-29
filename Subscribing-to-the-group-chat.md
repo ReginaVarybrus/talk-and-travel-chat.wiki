@@ -12,10 +12,9 @@ User flow:
 }
 ```
 
-Відповідь WS /countries/{countryName}: 
-* country - country DTO
-*  isSubscribed - чи юзер підписаний на країну
-
+Відповідь WS /{userId}/countries/{countryName}: 
+1. userId - ID користувача якому буде надіслано це повідомлення
+2. countryName - назва країни яку буде отримано
 
 ```json
 {
@@ -29,6 +28,8 @@ User flow:
  "isSubscribed" : "boolean"
 }
 
+* country - country DTO
+*  isSubscribed - чи юзер підписаний на країну
 
 
 ```
