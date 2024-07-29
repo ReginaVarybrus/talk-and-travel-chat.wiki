@@ -27,12 +27,10 @@ User flow:
  },
  "isSubscribed" : "boolean"
 }
-
-* country - country DTO
-*  isSubscribed - чи юзер підписаний на країну
-
-
 ```
+* country - country DTO
+* isSubscribed - чи юзер підписаний на країну
+
 
 Приєднання HTTP POST
 /countries/{name}/join
